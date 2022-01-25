@@ -1,9 +1,14 @@
-var() _(variable)_
-* count=0
+var() _variable_
+* var count=0
+* var num=4
 
-for () _(iteracion/bucle/secuencia)_
+for () _iteracion/bucle/secuencia_
+* 
 
-if () _(si, de condicionante)_
-* if (edat >18)
+if () _si, de condicionante_
+* if (edat >=18)
+* if (num %2 ==0)
+* if 
 
 else () _(si/no)_
+* 
