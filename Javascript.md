@@ -12,3 +12,9 @@ if () _si, de condicionante_
 
 else () _(si/no)_
 * 
+
+const
+*
+
+array
+*
