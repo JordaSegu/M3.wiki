@@ -18,3 +18,6 @@ const
 
 array
 *
+
+function
+*
