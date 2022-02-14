@@ -21,3 +21,9 @@ array
 
 function
 *
+
+var/let/const
+if/if else/else
+for/while/do while
+array/matrices
+funciones
